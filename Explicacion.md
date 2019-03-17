@@ -1,1 +1,0 @@
-En la presente wiki se dará a conocer los procesos por los cuales, se han seguido desde la recopilación de datos, la especificación, conceptualización y formalización del modelo ontológico segun **METHONTOLOGY**
